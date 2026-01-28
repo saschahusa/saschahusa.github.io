@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sascha Husa — Scientist</title>
+  <meta name="description" content="Sascha Husa — Investigador Científico at ICE-CSIC. Numerical relativity, gravitational-wave waveform modelling, and data analysis." />
+
+  <!-- Social preview -->
+  <meta property="og:title" content="Sascha Husa — Scientist" />
+  <meta property="og:description" content="Numerical relativity, waveform modelling, gravitational-wave data analysis." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg: #0b1020;
+      --card: rgba(255,255,255,.07);
+      --card2: rgba(255,255,255,.05);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.72);
+      --line: rgba(255,255,255,.14);
+      --link: #9ad1ff;
+      --accent: #7c5cff;
+      --ok: #41d18f;
+
+      --max: 980px;
+      --r: 16px;
+      --shadow: 0 20px 70px rgba(0,0,0,.38);
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+    }
+
+    *{ box-sizing: border-box; }
+    html,body{ height: 100%; }
+    body{
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--text);
+      background:
+        radial-gradient(1100px 520px at 18% -5%, rgba(124,92,255,.35), transparent 60%),
+        radial-gradient(950px 520px at 92% 8%, rgba(154,209,255,.23), transparent 58%),
+        radial-gradient(900px 520px at 45% 110%, rgba(65,209,143,.14), transparent 60%),
+        var(--bg);
+      line-height: 1.55;
+    }
+
+    a{ color: var(--link); text-decoration: none; }
+    a:hover{ text-decoration: underline; }
+    .wrap{ max-width: var(--max); margin: 0 auto; padding: 28px 18px 70px; }
+
+    header{
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      box-shadow: var(--shadow);
+    }
+
+    .avatar{
+      width: 110px; height: 110px;
+      border-radius: 22px;
+      border: 1px solid var(--line);
+      background: radial-gradient(120px 120px at 30% 25%, rgba(255,255,255,.12), rgba(255,255,255,.02));
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    .avatar img{ width: 100%; height: 100%; object-fit: cover; display: block; }
+    .avatar .hint{
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+      padding: 10px;
+    }
+
+    h1{ margin: 0; font-size: 34px; letter-spacing: -.4px; }
+    .subtitle{ margin-top: 4px; color: var(--muted); font-size: 15.5px; }
+    .chips{
+      display:flex; flex-wrap: wrap; gap: 8px;
+      margin-top: 12px;
+    }
+    .chip{
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .chip strong{ color: var(--text); font-weight: 600; }
+
+    .toplinks{
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .toplinks a{ font-weight: 600; }
+    .dot{ opacity: .55; }
+
+    nav{
+      margin: 18px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 14px;
+    }
+    nav a{
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      padding: 8px 10px;
+      border-radius: 12px;
+      color: var(--text);
+    }
+
+    .grid{
+      display: grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 16px;
+      margin-top: 18px;
+    }
+    @media (max-width: 880px){
+      header{ grid-template-columns: 1fr; }
+      .avatar{ width: 96px; height: 96px; border-radius: 18px; }
+      .grid{ grid-template-columns: 1fr; }
+    }
+
+    section{
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      background: rgba(255,255,255,.045);
+      box-shadow: 0 12px 40px rgba(0,0,0,.22);
+      overflow: hidden;
+    }
+    .sec-h{
+      padding: 14px 16px;
+      background: rgba(255,255,255,.03);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .sec-h h2{
+      margin: 0;
+      font-size: 16px;
+      letter-spacing: .2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.82);
+    }
+    .sec-h .small{ font-size: 12.5px; color: var(--muted); }
+    .sec-b{ padding: 14px 16px; }
+
+    .muted{ color: var(--muted); }
+    .mono{ font-family: var(--mono); }
+
+    ul{ margin: 10px 0 0; padding-left: 18px; }
+    li{ margin: 8px 0; }
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 16px;
+    }
+    @media (max-width: 520px){ .two-col{ grid-template-columns: 1fr; } }
+
+    .kvs{
+      display:grid;
+      grid-template-columns: 140px 1fr;
+      gap: 6px 12px;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    .kvs div:nth-child(odd){ color: var(--muted); }
+    .kvs div:nth-child(even){ color: var(--text); }
+
+    footer{
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+      display:flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .callout{
+      border: 1px solid rgba(65,209,143,.35);
+      background: rgba(65,209,143,.08);
+      border-radius: 14px;
+      padding: 10px 12px;
+      color: rgba(255,255,255,.86);
+      margin-top: 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <header>
+      <div class="avatar" aria-label="Profile photo">
+        <!-- Optional: add a photo file to your repo (e.g., photo.jpg) and replace this block with:
+             <img src="photo.jpg" alt="Portrait of Sascha Husa" />
+        -->
+        <div class="hint">Optional photo<br><span class="muted">Add <span class="mono">photo.jpg</span></span></div>
+      </div>
+
+      <div>
+        <h1>Sascha Husa</h1>
+        <div class="subtitle">
+          Investigador Científico (CSIC) · Institute of Space Sciences (ICE-CSIC) · Barcelona, Spain
+        </div>
+
+        <div class="chips">
+          <div class="chip"><strong>Gravitational-wave astronomy</strong></div>
+          <div class="chip">Numerical relativity</div>
+          <div class="chip">Waveform modelling</div>
+          <div class="chip">Data analysis</div>
+          <div class="chip">Black holes</div>
+          <div class="chip">HPC</div>
+        </div>
+
+        <div class="toplinks">
+          <span><a href="mailto:sascha.husa@csic.es">sascha.husa@csic.es</a></span>
+          <span class="dot">•</span>
+          <span><a href="https://orcid.org/0000-0002-0445-1971" target="_blank" rel="noopener">ORCID</a></span>
+          <span class="dot">•</span>
+          <span><a href="https://scholar.google.com/citations?user=egw5eS8AAAAJ" target="_blank" rel="noopener">Google Scholar</a></span>
+          <span class="dot">•</span>
+          <span><a href="https://inspirehep.net/authors/1005237" target="_blank" rel="noopener">INSPIRE</a></span>
+          <span class="dot">•</span>
+          <span><a href="https://www.ice.csic.es/research/theory-observations?view=article&id=54&catid=2" target="_blank" rel="noopener">ICE-CSIC profile</a></span>
+        </div>
+
+        <nav>
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#roles">Service & leadership</a>
+          <a href="#publications">Selected publications</a>
+          <a href="#talks">Invited talks</a>
+          <a href="#students">Students</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section id="about">
+        <div class="sec-h">
+          <h2>About</h2>
+          <div class="small">Human, but not fluffy</div>
+        </div>
+        <div class="sec-b">
+          <p>
+            I work at the interface of <strong>numerical relativity</strong>, <strong>gravitational-wave phenomenology</strong>,
+            and <strong>data analysis</strong>, with a focus on accurate and computationally efficient models for compact-binary signals.
+          </p>
+          <p class="muted">
+            I’m currently a Scientific Investigator (Investigador Científico) at the Institute of Space Sciences (ICE-CSIC).
+            My work has helped establish and evolve phenomenological waveform modelling used in the analysis of gravitational-wave
+            detections by the LIGO–Virgo collaborations, and I contribute to waveform efforts for LISA and next-generation detectors.
+          </p>
+
+          <div class="callout">
+            <strong>Open to:</strong> collaborations on waveform modelling, inference, and HPC-enabled analysis pipelines.
+          </div>
+
+          <div class="kvs" aria-label="Quick facts">
+            <div>Location</div><div>ICE-CSIC, Campus UAB (Cerdanyola del Vallès, Barcelona)</div>
+            <div>Keywords</div><div>Gravitational waves · Numerical relativity · Black holes · HPC</div>
+            <div>ORCID</div><div class="mono">0000-0002-0445-1971</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="roles">
+        <div class="sec-h">
+          <h2>Service & leadership</h2>
+          <div class="small">Selected</div>
+        </div>
+        <div class="sec-b">
+          <ul>
+            <li><strong>LIGO Scientific Collaboration</strong>: member since 2007; Council member since 2015.</li>
+            <li><strong>LISA Consortium</strong>: member since 2018; PI for UIB contributions (2018–2023); council member representing IEEC group (since 2025).</li>
+            <li><strong>LISA Distributed Data Processing Center (DDPC)</strong>: co-chair of waveform coordination unit (since 2025).</li>
+            <li><strong>Einstein Telescope Collaboration</strong>: co-chair, Observational Science Board Division 8 (waveforms) (since 2025).</li>
+          </ul>
+          <p class="muted" style="margin-top:10px">
+            (Details and dates are in my CV; this list is intentionally short.)
+          </p>
+        </div>
+      </section>
+
+      <section id="research">
+        <div class="sec-h">
+          <h2>Research</h2>
+          <div class="small">What I do</div>
+        </div>
+        <div class="sec-b">
+          <div class="two-col">
+            <div>
+              <strong>Waveform modelling</strong>
+              <div class="muted">Phenomenological IMR models, subdominant harmonics, precession & eccentricity.</div>
+            </div>
+            <div>
+              <strong>Numerical relativity</strong>
+              <div class="muted">BBH simulations, hybrids, accuracy requirements, stability & methodology.</div>
+            </div>
+            <div>
+              <strong>Inference & data analysis</strong>
+              <div class="muted">Model-systematics, fast likelihoods/surrogates, practical pipelines.</div>
+            </div>
+            <div>
+              <strong>High-performance computing</strong>
+              <div class="muted">Large-scale computing allocations; efficient model evaluation for analysis.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="publications">
+        <div class="sec-h">
+          <h2>Selected publications</h2>
+          <div class="small">Representative</div>
+        </div>
+        <div class="sec-b">
+          <ul>
+            <li><span class="muted">2022</span> — Detailed analysis of GW190521 with phenomenological waveform models.</li>
+            <li><span class="muted">2022</span> — Time-domain phenomenological model of subdominant harmonics for nonprecessing BBH.</li>
+            <li><span class="muted">2021</span> — Toward routine use of subdominant harmonics in inference: re-analysis of GW190412 with IMRPhenomX.</li>
+            <li><span class="muted">2020</span> — Setting the cornerstone for the IMRPhenomX family (dominant harmonic).</li>
+            <li><span class="muted">2016</span> — Frequency-domain gravitational waves from non-precessing black-hole binaries: new numerical waveforms and anatomy of the signal.</li>
+          </ul>
+          <p class="muted">
+            Full list: <a href="https://scholar.google.com/citations?user=egw5eS8AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+            · <a href="https://inspirehep.net/authors/1005237" target="_blank" rel="noopener">INSPIRE</a>.
+          </p>
+        </div>
+      </section>
+
+      <section id="talks">
+        <div class="sec-h">
+          <h2>Invited talks</h2>
+          <div class="small">Recent examples</div>
+        </div>
+        <div class="sec-b">
+          <ul>
+            <li><span class="muted">07/2023</span> — “Status and open issues for numerical relativity as a tool for waveform modelling” (Copenhagen).</li>
+            <li><span class="muted">03/2023</span> — “Computing and waveform models for the Einstein Telescope” (Aachen).</li>
+            <li><span class="muted">09/2022</span> — “Motivating Numerical Relativity through Gravitational Waves” (Dublin).</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="students">
+        <div class="sec-h">
+          <h2>Students</h2>
+          <div class="small">Supervision</div>
+        </div>
+        <div class="sec-b">
+          <p class="muted">
+            I have supervised multiple PhD and MSc students and undergraduate theses across gravitational-wave modelling and data analysis.
+            (I can add a curated list here if you want names & topics visible.)
+          </p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="sec-h">
+          <h2>Contact</h2>
+          <div class="small">Best ways to reach me</div>
+        </div>
+        <div class="sec-b">
+          <p>
+            Email: <a href="mailto:sascha.husa@csic.es">sascha.husa@csic.es</a><br/>
+            ORCID: <a href="https://orcid.org/0000-0002-0445-1971" target="_blank" rel="noopener">0000-0002-0445-1971</a>
+          </p>
+          <p class="muted">
+            ICE-CSIC · Campus UAB · Cerdanyola del Vallès (Barcelona)
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <div>© <span id="y"></span> Sascha Husa</div>
+      <div class="muted">Last updated: <span class="mono">2026-01-28</span> · Built with plain HTML/CSS</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
